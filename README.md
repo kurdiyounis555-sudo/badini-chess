@@ -1,1 +1,1 @@
-# chess-badini
+# badini-chess
